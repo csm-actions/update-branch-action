@@ -207,10 +207,15 @@ ${message}
   it("shows how to fix the change of the head", () => {
     expect(
       failureComment(
-        { status: 422, message: "expected head sha didn't match current head ref." },
+        {
+          status: 422,
+          message: "expected head sha didn't match current head ref.",
+        },
         workflowUrl,
       ),
-    ).toContain("The pull request branch was updated while updating it. Please try again.");
+    ).toContain(
+      "The pull request branch was updated while updating it. Please try again.",
+    );
   });
 
   it("doesn't show a hint for other errors", () => {
