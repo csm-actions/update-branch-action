@@ -75,6 +75,7 @@ Permissions:
 
 - `contents:write`: To create commits
 - `pull_requests:write`: To notify problems on the server side to pull requests
+- `workflows:write` (optional): To merge base branches which change GitHub Actions workflow files. If the installation has this permission, the server workflow grants it to the token automatically. Otherwise, updating such a branch fails. The server workflow only merges commits which already exist in the base branch, so it can't write arbitrary workflow changes
 
 Installed Repositories: Install the app into the server repository and client repositories.
 

@@ -15,7 +15,7 @@
     "@octokit/rest": "^22.0.0",
     "@suzuki-shunsuke/actions-aws-oidc": "npm:@jsr/suzuki-shunsuke__actions-aws-oidc@^0.2.0",
     "@suzuki-shunsuke/github-app-jwt-aws-kms": "npm:@jsr/suzuki-shunsuke__github-app-jwt-aws-kms@^0.2.0",
-    "@suzuki-shunsuke/github-app-token": "npm:@jsr/suzuki-shunsuke__github-app-token@^0.2.0"
+    "@suzuki-shunsuke/github-app-token": "npm:@jsr/suzuki-shunsuke__github-app-token@^0.2.2"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
